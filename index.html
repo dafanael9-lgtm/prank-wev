@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Sistem Peringatan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="startOverlay">
+    <h2>Sistem Pemeriksaan Keamanan</h2>
+    <button id="btnStart">Mulai Pemeriksaan</button>
+  </div>
+
+  <div class="scanlines"></div>
+
+  <div class="content">
+    <div class="warning-icon">⚠️</div>
+    <h1 class="glitch">HP ANDA TERKUNCI</h1>
+    <p>Aktivitas mencurigakan terdeteksi.<br>Sistem mengunci perangkat Anda untuk keamanan.</p>
+    <div class="status" id="statusText">Menghubungkan ke server...</div>
+  </div>
+
+  <button class="secret-stop" id="stopBtn"></button>
+
+  <!-- Tag audio ditaruh di sini, aman -->
+  <audio id="suaraDesah" src="desah.mp3" loop></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
